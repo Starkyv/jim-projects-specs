@@ -1,0 +1,80 @@
+App for personal trainers to manager their clients.
+
+Checkpoints
+1. Personal Trainer 
+   -Login Page
+   -Client Management
+   -Workout Management
+   -Diet Management
+   -Progress Tracking
+   -Update tracker
+
+1. Client
+   -Login Page
+   -Workout Management
+   -Diet Management
+   -Progress Tracking
+   -Update tracker
+
+Auth: 
+- Phone number verification
+- OTP generation and verification
+- User type selection (Personal Trainer, Client)
+- Session management
+- Role-based access control
+
+
+## PT Client Invitation and Onboarding Flow
+
+### 1. PT Invitation Process
+- PT generates unique, time-limited invite link for new client
+- PT sends invite link via text to client
+- Invite links are secure and validated
+- user-story-pt-client-invitation.md
+
+Client onboarding:
+- Name and phone number input and validation
+- Phone number verification
+- OTP generation and verification
+- Session management
+- Role-based access control
+- Post-login questionnaire system
+- Mandatory questionnaire completion
+
+Workout builder:
+- PT creates customized workout routines for clients
+- Day-by-day weekly planning with visual calendar
+- Exercise library with search/filter by muscle group, equipment
+- Custom exercise creation with descriptions and form cues
+- Configure sets, reps, rest time, equipment, notes
+- Save as templates OR send directly to clients
+- Real-time client notifications and workout updates
+- Edit, duplicate, archive existing workouts
+
+Weekly updates:
+- Client submits weekly progress updates to PT
+- Photo uploads for body progress tracking
+- Weight tracking with date stamps
+- Optional text notes and comments
+- PT receives notifications for new updates
+- Progress history and timeline view
+- PT can respond with feedback and encouragement
+- Update reminders and scheduling
+
+
+inspirations:
+- https://www.behance.net/asset/718887/Fitness-and-Workout-Mobile-App-UI-Design?tracking_source=services_modal+project+overlay
+- https://dribbble.com/shots/23946492-Workout-Tracker-App
+- https://www.getdropset.app/
+
+
+
+
+
+
+
+
+
+
+
+

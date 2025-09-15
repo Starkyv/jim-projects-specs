@@ -1,0 +1,12 @@
+1. Question 1 (Yes/No)
+
+Scenarios I tested : (Jones)
+1. How will the trainer know the client has worked out today? Like how can he check in and the trainer is updated on that? (Yes, using the workoutHistory table)
+2. The trainer is asking for a weekly update for the client, asking his current physique and weight everything, can this been done using the existing schema? (No, suggested a new table to be added here)
+3. What if a client wants to take a break due to some medical or personal emergencies? Can this be done using existing schema? (No, suggested to add status attribute in user table, and a break management table from when to when, reason, etc to have more data on it)
+4. What if trainer wants to just change some things in the current workout routine for the client and tell him to the next week? How will this work in this existing schema? (Yes, fully supproted in current schema, suggested for scheduled roleout for trainers as an additional feature)
+5. What if client wants to give feedbacks to the trainer like say in this week, what felt great and what didnt workout much, giving a better feedback like at the end of the routine or week? Like this can be done via directly messaging the trainer personally, if we are trying to make it easier for the client in this platform, is there any support for this on exisitng schema? (No, suggested a client feedback table)
+6. What if trainer wants to change something in the current routine, like not a big chance, but a minor change he feels he needs to do when client is middle of routine. Is this supported in the exisitng schema? (Yes, fully supported)
+7. What if trainer wants to get analytics of the client, how far he/she has come? What has improved, what needs improvement something like that. Is this supported in the exisitng schema? (Partially and schema-wise yes, metric wise seems good. Only thing is photo predictive analysis info, body fat percent details, body measurements, optional).
+8. What if a new client is onboarded and trainer wants to give him a beginner routine but don't want to go through the process of creating routine again for client which is redundant. Is this supported in the exisitng schema? (Yes, fully supported)
+9. 
